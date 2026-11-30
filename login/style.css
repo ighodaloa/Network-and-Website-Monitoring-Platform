@@ -1,3 +1,17 @@
+@font-face {
+  font-family: 'MyComicFont';
+  src: url('../assets/COMIC.TTF') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+/* Bold font for <strong> tags */
+@font-face {
+  font-family: 'MyComicFont';
+  src: url('../assets/COMICBD.TTF') format('truetype');
+  font-weight: bold;
+  font-style: normal;
+}
+
 /* UNIVERSAL RESETS */
 *, *::before, *::after {
     margin: 0;
@@ -13,7 +27,7 @@ form button {
 
 /* BODY */
 body {
-    font-family: 'Comic Sans MS', 'Comic Sans', 'Comic Neue', cursive;
+    font-family: 'MyComicFont', sans-serif;
     display: flex;
     flex-direction: column;
     justify-content: space-between; /* pushes header to top, footer to bottom, main in center */
