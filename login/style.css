@@ -1,0 +1,122 @@
+/* UNIVERSAL RESETS */
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+form input,
+form button {
+    font: inherit;
+}
+/* UNIVERSAL RESETS */
+
+
+/* BODY */
+body {
+    font-family: 'Comic Sans MS', 'Comic Sans', 'Comic Neue', cursive;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; /* pushes header to top, footer to bottom, main in center */
+    min-height: 100vh; /* ensures body is at least as tall as the screen (helps make sure footer is at the bottom) */
+    min-height: 100dvh; /* to handle collapsing browser toolbars. */
+    background-color: rgb(210, 228, 240);
+}
+/* BODY */
+
+
+/* HEADER */
+header {
+    width: 90%;
+    max-width: 440px;
+    padding: 35px 0px;
+    margin: 0px auto;
+}
+@media (max-width: 173.70px) {
+    header img {
+        width: 90%;
+        height: auto;
+    }
+}
+header h2 {
+    font-size: 18px;
+    color: #0b263a;
+}
+/* HEADER */
+
+/* TITLE */
+.sign-in-section {
+    width: 90%;
+    max-width: 440px;
+    margin: auto;
+}
+.sign-in-section h1 {
+    font-size: 24px;
+}
+/* TITLE */
+
+/* NEW USER CREATION */
+.new-user-creation {
+    gap: 8px;
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 0px 44px 0px;
+}
+.new-user-creation a {
+    color: #3A5F7A;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.2s ease;
+}
+.new-user-creation a:hover,
+.new-user-creation a:focus-visible {
+    background-color: #C1D9EA;
+}
+@media (max-width: 360px) { /* for mobile screens dynamicness */
+    .new-user-creation {
+        flex-direction: column;
+    }
+}
+/* NEW USER CREATION */
+
+/* USERNAME+PASSWORD INPUT */
+form div {
+    display: flex;
+    flex-direction: column;
+    margin: 8px 0px;
+}
+form input {
+    height: 41px;
+    padding: 7px 14px;
+    border: 2.33px solid #767676;
+    border-radius: 6px;
+    background-color: white;
+    color: black;
+}
+form button {
+    width: 100%;
+    height: 48px;
+    padding: 7px 14px;
+    border: 2.33px solid #3A5F7A;
+    border-radius: 6px;
+    background-color: #3A5F7A;
+    color: white;
+    margin-top: 36px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+form button:hover,
+form button:focus-visible {
+    background-color: #2F4F66;
+}
+/* USERNAME+PASSWORD INPUT */
+
+/* FOOTER */
+footer {
+    width: 90%;
+    max-width: 440px;
+    margin: 0px auto;
+    padding: 35px 0px;
+    display: flex;
+    justify-content: center;
+}
+/* FOOTER */
